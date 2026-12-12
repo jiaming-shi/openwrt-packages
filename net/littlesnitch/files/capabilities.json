@@ -2,24 +2,36 @@
     "bounding": [
         "CAP_BPF",
         "CAP_DAC_READ_SEARCH",
+        "CAP_NET_BIND_SERVICE",
         "CAP_PERFMON",
+        "CAP_SETPCAP",
         "CAP_SYS_ADMIN",
-        "CAP_SYS_RESOURCE"
+        "CAP_SYS_RESOURCE",
+        "CAP_SETUID",
+        "CAP_SETGID"
     ],
     "effective": [
         "CAP_BPF",
         "CAP_DAC_READ_SEARCH",
+        "CAP_NET_BIND_SERVICE",
         "CAP_PERFMON",
+        "CAP_SETPCAP",
         "CAP_SYS_ADMIN",
-        "CAP_SYS_RESOURCE"
+        "CAP_SYS_RESOURCE",
+        "CAP_SETUID",
+        "CAP_SETGID"
     ],
     "ambient": [],
     "permitted": [
         "CAP_BPF",
         "CAP_DAC_READ_SEARCH",
+        "CAP_NET_BIND_SERVICE",
         "CAP_PERFMON",
+        "CAP_SETPCAP",
         "CAP_SYS_ADMIN",
-        "CAP_SYS_RESOURCE"
+        "CAP_SYS_RESOURCE",
+        "CAP_SETUID",
+        "CAP_SETGID"
     ],
     "inheritable": []
 }
